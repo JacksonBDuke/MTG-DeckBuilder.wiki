@@ -30,6 +30,3 @@ You MUST have Java installed for this application to work. Get the most recent v
 * Ability to load and edit JSON decks
 
  *Requires the "Add online image-storage options" feature.
-
-Eventually I would like to make this create the JSON object itself for Tabletop Simulator instead of you having to import the uploaded image. This will require the application to have access to some online storage to host the deck images it produces. This would further automate the 
-
