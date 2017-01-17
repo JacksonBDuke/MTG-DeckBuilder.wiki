@@ -2,6 +2,8 @@
 
 Currently this is a simple pet-project which only outputs a 3320x3255 resolution PNG image file.
 
+You MUST have Java installed for this application to work. Get the most recent version [here](https://java.com/en/download/).
+
 # How to use this deck image with Tabletop Simulator
 
 1. Upload the deck image to your online image-storage of choice
